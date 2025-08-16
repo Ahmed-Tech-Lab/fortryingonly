@@ -1,0 +1,358 @@
+/* Health Tracker Page */
+.tracker-section {
+    padding: 5rem 0;
+}
+
+.tracker-title {
+    font-size: 2.25rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 4rem;
+    color: #1f2937;
+}
+
+.tracker-card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.tracker-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.tracker-icon {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 1rem;
+}
+
+.tracker-icon.blue {
+    background-color: #dbeafe;
+}
+
+.tracker-icon.blue i {
+    color: #2563eb;
+}
+
+.tracker-icon.green {
+    background-color: #dcfce7;
+}
+
+.tracker-icon.green i {
+    color: #16a34a;
+}
+
+.tracker-icon.orange {
+    background-color: #fed7aa;
+}
+
+.tracker-icon.orange i {
+    color: #ea580c;
+}
+
+.tracker-icon.red {
+    background-color: #fee2e2;
+}
+
+.tracker-icon.red i {
+    color: #dc2626;
+}
+
+.tracker-card-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.tracker-progress {
+    margin-bottom: 1.5rem;
+}
+
+.tracker-progress-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+.tracker-progress-bar {
+    width: 100%;
+    background-color: #e5e7eb;
+    border-radius: 9999px;
+    height: 1rem;
+}
+
+.tracker-progress-fill {
+    height: 1rem;
+    border-radius: 9999px;
+    transition: width 0.5s ease;
+}
+
+.tracker-progress-fill.blue {
+    background-color: #3b82f6;
+}
+
+.tracker-progress-fill.green {
+    background-color: #10b981;
+}
+
+.tracker-progress-fill.orange {
+    background-color: #f97316;
+}
+
+.tracker-progress-fill.red {
+    background-color: #ef4444;
+}
+
+.tracker-buttons {
+    display: flex;
+    gap: 0.75rem;
+    gap-reverse: 0.75rem;
+}
+
+.tracker-btn {
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    color: white;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    transform: scale(1);
+}
+
+.tracker-btn:hover {
+    transform: scale(1.05);
+}
+
+.tracker-btn.blue {
+    background-color: #3b82f6;
+}
+
+.tracker-btn.blue:hover {
+    background-color: #2563eb;
+}
+
+.tracker-btn.green {
+    background-color: #10b981;
+}
+
+.tracker-btn.green:hover {
+    background-color: #059669;
+}
+
+.tracker-btn.orange {
+    background-color: #f97316;
+}
+
+.tracker-btn.orange:hover {
+    background-color: #ea580c;
+}
+
+.tracker-btn.red {
+    background-color: #ef4444;
+}
+
+.tracker-btn.red:hover {
+    background-color: #dc2626;
+}
+
+.tracker-btn.gray {
+    background-color: #6b7280;
+}
+
+.tracker-btn.gray:hover {
+    background-color: #4b5563;
+}
+
+.tracker-btn.small {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+}
+
+.tracker-btn.small i {
+    font-size: 0.75rem;
+}
+
+.tracker-summary {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.tracker-summary-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.tracker-summary-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.tracker-summary-buttons {
+    display: flex;
+    gap: 0.75rem;
+    gap-reverse: 0.75rem;
+}
+
+.summary-btn {
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    color: white;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    transform: scale(1);
+    font-size: 0.875rem;
+}
+
+.summary-btn:hover {
+    transform: scale(1.05);
+}
+
+.summary-btn.yellow {
+    background-color: #eab308;
+}
+
+.summary-btn.yellow:hover {
+    background-color: #ca8a04;
+}
+
+.summary-btn.purple {
+    background-color: #a855f7;
+}
+
+.summary-btn.purple:hover {
+    background-color: #9333ea;
+}
+
+.tracker-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.summary-item {
+    text-align: center;
+    padding: 1rem;
+    border-radius: 0.75rem;
+}
+
+.summary-item.blue {
+    background: linear-gradient(to bottom right, #dbeafe, #bfdbfe);
+}
+
+.summary-item.green {
+    background: linear-gradient(to bottom right, #dcfce7, #bbf7d0);
+}
+
+.summary-item.orange {
+    background: linear-gradient(to bottom right, #fed7aa, #fdba74);
+}
+
+.summary-item.red {
+    background: linear-gradient(to bottom right, #fee2e2, #fecaca);
+}
+
+.summary-icon {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 0.75rem;
+}
+
+.summary-icon.blue {
+    background-color: #3b82f6;
+}
+
+.summary-icon.green {
+    background-color: #10b981;
+}
+
+.summary-icon.orange {
+    background-color: #f97316;
+}
+
+.summary-icon.red {
+    background-color: #ef4444;
+}
+
+.summary-icon i {
+    color: white;
+}
+
+.summary-number {
+    font-size: 1.875rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.summary-number.blue {
+    color: #1d4ed8;
+}
+
+.summary-number.green {
+    color: #047857;
+}
+
+.summary-number.orange {
+    color: #c2410c;
+}
+
+.summary-number.red {
+    color: #b91c1c;
+}
+
+.summary-label {
+    color: #4b5563;
+    font-size: 0.875rem;
+}
+
+/* Tracker Grid Layout - Responsive */
+.tracker-grid {
+    display: grid;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+/* Mobile: Stack vertically */
+.tracker-grid {
+    grid-template-columns: 1fr;
+}
+
+/* Tablet and up: 2x2 grid */
+@media (min-width: 768px) {
+    .tracker-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Large screens: Keep 2x2 grid but with more spacing */
+@media (min-width: 1024px) {
+    .tracker-grid {
+        gap: 2.5rem;
+    }
+}
+
+/* Progress Bar Widths - Controlled by JavaScript */
+.tracker-progress-fill[style*="width: 0%"] { width: 0% !important; }
+.tracker-progress-fill[style*="width: 12.5%"] { width: 12.5% !important; }
+.tracker-progress-fill[style*="width: 25%"] { width: 25% !important; }
+.tracker-progress-fill[style*="width: 37.5%"] { width: 37.5% !important; }
+.tracker-progress-fill[style*="width: 50%"] { width: 50% !important; }
+.tracker-progress-fill[style*="width: 62.5%"] { width: 62.5% !important; }
+.tracker-progress-fill[style*="width: 75%"] { width: 75% !important; }
+.tracker-progress-fill[style*="width: 87.5%"] { width: 87.5% !important; }
+.tracker-progress-fill[style*="width: 100%"] { width: 100% !important; } 

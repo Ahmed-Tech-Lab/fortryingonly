@@ -1,0 +1,104 @@
+/* Prevention Page */
+.prevention-section {
+    padding: 5rem 0;
+}
+
+.prevention-title {
+    font-size: 2.25rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 4rem;
+    color: #1f2937;
+}
+
+.prevention-card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.prevention-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.prevention-icon {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 1rem;
+}
+
+.prevention-icon.red {
+    background-color: #fee2e2;
+}
+
+.prevention-icon.red i {
+    color: #dc2626;
+}
+
+.prevention-icon.blue {
+    background-color: #dbeafe;
+}
+
+.prevention-icon.blue i {
+    color: #2563eb;
+}
+
+.prevention-card-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.prevention-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.prevention-list li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.75rem;
+    color: #4b5563;
+}
+
+.prevention-list i {
+    margin-left: 0.5rem;
+    color: #10b981;
+}
+
+.prevention-tip {
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    color: white;
+}
+
+.prevention-tip.green {
+    background: linear-gradient(to bottom right, #4ade80, #059669);
+}
+
+.prevention-tip.indigo {
+    background: linear-gradient(to bottom right, #818cf8, #3730a3);
+}
+
+.prevention-tip.purple {
+    background: linear-gradient(to bottom right, #a855f7, #7c3aed);
+}
+
+.prevention-tip-icon {
+    font-size: 1.875rem;
+    margin-bottom: 1rem;
+}
+
+.prevention-tip-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+} 

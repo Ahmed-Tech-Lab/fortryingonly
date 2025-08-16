@@ -1,0 +1,132 @@
+/* Courses Page */
+.courses-section {
+    padding: 5rem 0;
+}
+
+.courses-title {
+    font-size: 2.25rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 4rem;
+    color: #1f2937;
+}
+
+.course-card {
+    background-color: white;
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.course-header {
+    height: 12rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.course-header.blue {
+    background: linear-gradient(to bottom right, #60a5fa, #2563eb);
+}
+
+.course-header.green {
+    background: linear-gradient(to bottom right, #4ade80, #059669);
+}
+
+.course-header.purple {
+    background: linear-gradient(to bottom right, #a855f7, #7c3aed);
+}
+
+.course-header.red {
+    background: linear-gradient(to bottom right, #f87171, #dc2626);
+}
+
+.course-header.yellow {
+    background: linear-gradient(to bottom right, #facc15, #ca8a04);
+}
+
+.course-header.indigo {
+    background: linear-gradient(to bottom right, #818cf8, #4338ca);
+}
+
+.course-header i {
+    color: white;
+    font-size: 3.75rem;
+}
+
+.course-content {
+    padding: 1.5rem;
+}
+
+.course-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+.course-description {
+    color: #4b5563;
+    margin-bottom: 1rem;
+}
+
+.course-btn {
+    background-color: #2563eb;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.course-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.course-btn.blue {
+    background-color: #2563eb;
+}
+
+.course-btn.blue:hover {
+    background-color: #1d4ed8;
+}
+
+.course-btn.green {
+    background-color: #059669;
+}
+
+.course-btn.green:hover {
+    background-color: #047857;
+}
+
+.course-btn.purple {
+    background-color: #7c3aed;
+}
+
+.course-btn.purple:hover {
+    background-color: #6d28d9;
+}
+
+.course-btn.red {
+    background-color: #dc2626;
+}
+
+.course-btn.red:hover {
+    background-color: #b91c1c;
+}
+
+.course-btn.yellow {
+    background-color: #ca8a04;
+}
+
+.course-btn.yellow:hover {
+    background-color: #a16207;
+}
+
+.course-btn.indigo {
+    background-color: #4338ca;
+}
+
+.course-btn.indigo:hover {
+    background-color: #3730a3;
+}

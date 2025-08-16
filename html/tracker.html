@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متابعة الصحة - وقاية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/tracker.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="nav-main">
+        <div class="container mx-auto px-6 py-5">
+            <div class="flex justify-between items-center">
+                <!-- Logo Section -->
+                <div class="logo-container group">
+                    <div class="relative">
+                        <div class="logo-icon">
+                            <i class="fas fa-heartbeat text-white text-xl animate-pulse"></i>
+                        </div>
+                        <!-- Glow effect -->
+                        <div class="logo-glow"></div>
+                    </div>
+                    <div>
+                        <h1 class="logo-text">
+                            وقاية
+                        </h1>
+                        <p class="logo-subtitle">رحلتك نحو حياة صحية أفضل</p>
+                    </div>
+                    </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-2 space-x-reverse">
+                    <a href="../index.html" class="nav-item home">
+                        <i class="nav-icon fas fa-home text-sm ml-2"></i>
+                        الرئيسية
+                    </a>
+                    <a href="prevention.html" class="nav-item prevention">
+                        <i class="nav-icon fas fa-shield-alt text-sm ml-2"></i>
+                        الوقاية من الأمراض
+                    </a>
+                    <a href="tracker.html" class="nav-item tracker active">
+                        <i class="nav-icon fas fa-chart-line text-sm ml-2"></i>
+                        متابعة الصحة
+                    </a>
+                    <a href="courses.html" class="nav-item courses">
+                        <i class="nav-icon fas fa-graduation-cap text-sm ml-2"></i>
+                        الدورات
+                    </a>
+                    
+                    <!-- Login Button with special styling -->
+                    <a href="login.html" class="nav-item login-btn">
+                        <i class="fas fa-user text-sm ml-2"></i>
+                        تسجيل الدخول
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="mobile-menu hidden">
+        <div class="px-6 py-6 space-y-2">
+            <a href="../index.html" class="mobile-menu-item home">
+                <i class="fas fa-home ml-3"></i>
+                <span class="font-medium">الرئيسية</span>
+            </a>
+            <a href="prevention.html" class="mobile-menu-item prevention">
+                <i class="fas fa-shield-alt ml-3"></i>
+                <span class="font-medium">الوقاية من الأمراض</span>
+            </a>
+            <a href="tracker.html" class="mobile-menu-item tracker active">
+                <i class="fas fa-chart-line ml-3"></i>
+                <span class="font-medium">متابعة الصحة</span>
+            </a>
+            <a href="courses.html" class="mobile-menu-item courses">
+                <i class="fas fa-graduation-cap ml-3"></i>
+                <span class="font-medium">الدورات</span>
+            </a>
+            <div class="border-t border-white border-opacity-20 pt-4 mt-4">
+                <a href="login.html" class="mobile-menu-item mobile-login-btn">
+                    <i class="fas fa-user text-white ml-3"></i>
+                    <span>تسجيل الدخول</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="pt-20">
+        <!-- Health Tracker Page -->
+        <div id="trackerPage" class="page active">
+            <section class="tracker-section">
+                <div class="container mx-auto px-6">
+                    <h1 class="tracker-title">متابعة صحتك اليومية</h1>
+                    
+                    <div class="tracker-grid">
+                        <!-- Water Tracker -->
+                        <div class="tracker-card">
+                            <div class="tracker-header">
+                                <div class="tracker-icon blue water-drop">
+                                    <i class="fas fa-tint"></i>
+                                </div>
+                                <h2 class="tracker-card-title">متابعة شرب الماء</h2>
+                            </div>
+                            <div class="tracker-progress">
+                                <div class="tracker-progress-header">
+                                    <span>الهدف اليومي: 8 أكواب</span>
+                                    <span id="waterCount">0/8</span>
+                                </div>
+                                <div class="tracker-progress-bar">
+                                    <div id="waterProgress" class="tracker-progress-fill blue"></div>
+                                </div>
+                            </div>
+                            <div class="tracker-buttons">
+                                <button onclick="addWater()" class="tracker-btn blue flex-1">
+                                    <i class="fas fa-plus ml-2"></i> أضف كوب
+                                </button>
+                                <button onclick="removeWater()" class="tracker-btn red">
+                                    <i class="fas fa-minus"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Exercise Tracker -->
+                        <div class="tracker-card">
+                            <div class="tracker-header">
+                                <div class="tracker-icon green">
+                                    <i class="fas fa-dumbbell"></i>
+                                </div>
+                                <h2 class="tracker-card-title">متابعة التمارين</h2>
+                            </div>
+                            <div class="tracker-progress">
+                                <div class="tracker-progress-header">
+                                    <span>الهدف اليومي: 30 دقيقة</span>
+                                    <span id="exerciseCount">0/30 دقيقة</span>
+                                </div>
+                                <div class="tracker-progress-bar">
+                                    <div id="exerciseProgress" class="tracker-progress-fill green"></div>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-3 gap-2">
+                                <button onclick="addExercise(15)" class="tracker-btn green small">
+                                    <i class="fas fa-plus text-xs"></i> 15د
+                                </button>
+                                <button onclick="addExercise(30)" class="tracker-btn green small">
+                                    <i class="fas fa-plus text-xs"></i> 30د
+                                </button>
+                                <button onclick="removeExercise(15)" class="tracker-btn red small">
+                                    <i class="fas fa-minus text-xs"></i> 15د
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Walking/Running Tracker -->
+                    <div class="tracker-grid">
+                        <div class="tracker-card">
+                            <div class="tracker-header">
+                                <div class="tracker-icon orange">
+                                    <i class="fas fa-walking"></i>
+                                </div>
+                                <h2 class="tracker-card-title">متابعة المشي</h2>
+                            </div>
+                            <div class="tracker-progress">
+                                <div class="tracker-progress-header">
+                                    <span>الهدف اليومي: 10 كم</span>
+                                    <span id="walkingCount">0/10 كم</span>
+                                </div>
+                                <div class="tracker-progress-bar">
+                                    <div id="walkingProgress" class="tracker-progress-fill orange"></div>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-4 gap-2">
+                                <button onclick="addWalking(1)" class="tracker-btn orange small">
+                                    <i class="fas fa-plus text-xs"></i> 1كم
+                                </button>
+                                <button onclick="addWalking(5)" class="tracker-btn orange small">
+                                    <i class="fas fa-plus text-xs"></i> 5كم
+                                </button>
+                                <button onclick="removeWalking(1)" class="tracker-btn red small">
+                                    <i class="fas fa-minus text-xs"></i> 1كم
+                                </button>
+                                <button onclick="removeWalking(5)" class="tracker-btn red small">
+                                    <i class="fas fa-minus text-xs"></i> 5كم
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="tracker-card">
+                            <div class="tracker-header">
+                                <div class="tracker-icon red">
+                                    <i class="fas fa-running"></i>
+                                </div>
+                                <h2 class="tracker-card-title">متابعة الجري</h2>
+                            </div>
+                            <div class="tracker-progress">
+                                <div class="tracker-progress-header">
+                                    <span>الهدف اليومي: 5 كم</span>
+                                    <span id="runningCount">0/5 كم</span>
+                                </div>
+                                <div class="tracker-progress-bar">
+                                    <div id="runningProgress" class="tracker-progress-fill red"></div>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-4 gap-2">
+                                <button onclick="addRunning(1)" class="tracker-btn red small">
+                                    <i class="fas fa-plus text-xs"></i> 1كم
+                                </button>
+                                <button onclick="addRunning(3)" class="tracker-btn red small">
+                                    <i class="fas fa-plus text-xs"></i> 3كم
+                                </button>
+                                <button onclick="removeRunning(1)" class="tracker-btn gray small">
+                                    <i class="fas fa-minus text-xs"></i> 1كم
+                                </button>
+                                <button onclick="removeRunning(3)" class="tracker-btn gray small">
+                                    <i class="fas fa-minus text-xs"></i> 3كم
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Weekly Summary -->
+                    <div class="tracker-summary">
+                        <div class="tracker-summary-header">
+                            <h2 class="tracker-summary-title">الملخص الأسبوعي</h2>
+                            <div class="tracker-summary-buttons">
+                                <button onclick="resetDaily()" class="summary-btn yellow">
+                                    <i class="fas fa-redo ml-1"></i> إعادة تعيين يومي
+                                </button>
+                                <button onclick="resetWeekly()" class="summary-btn purple">
+                                    <i class="fas fa-calendar-week ml-1"></i> إعادة تعيين أسبوعي
+                                </button>
+                            </div>
+                        </div>
+                        <div class="tracker-summary-grid">
+                            <div class="summary-item blue">
+                                <div class="summary-icon blue">
+                                    <i class="fas fa-tint"></i>
+                                </div>
+                                <div class="summary-number blue" id="weeklyWater">0</div>
+                                <div class="summary-label">أكواب ماء</div>
+                            </div>
+                            <div class="summary-item green">
+                                <div class="summary-icon green">
+                                    <i class="fas fa-dumbbell"></i>
+                                </div>
+                                <div class="summary-number green" id="weeklyExercise">0</div>
+                                <div class="summary-label">دقيقة تمرين</div>
+                            </div>
+                            <div class="summary-item orange">
+                                <div class="summary-icon orange">
+                                    <i class="fas fa-walking"></i>
+                                </div>
+                                <div class="summary-number orange" id="weeklyWalking">0</div>
+                                <div class="summary-label">كم مشي</div>
+                            </div>
+                            <div class="summary-item red">
+                                <div class="summary-icon red">
+                                    <i class="fas fa-running"></i>
+                                </div>
+                                <div class="summary-number red" id="weeklyRunning">0</div>
+                                <div class="summary-label">كم جري</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- Background Pattern -->
+        <div class="footer-pattern">
+            <div class="footer-pattern-item cyan"></div>
+            <div class="footer-pattern-item pink"></div>
+            <div class="footer-pattern-item green"></div>
+            <div class="footer-pattern-item yellow"></div>
+        </div>
+        
+        <div class="footer-content">
+            <!-- Newsletter Section -->
+            <div class="newsletter-section">
+                <div class="newsletter-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h3 class="newsletter-title">
+                    اشترك في نشرتنا الإخبارية
+                </h3>
+                <p class="newsletter-description">احصل على أحدث النصائح الصحية والمقالات المفيدة مباشرة في بريدك الإلكتروني</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="أدخل بريدك الإلكتروني" class="newsletter-input">
+                    <button class="newsletter-btn">
+                        اشترك
+                    </button>
+                </div>
+            </div>
+
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-brand-header">
+                        <div class="footer-brand-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div>
+                            <h3 class="footer-brand-title">وقاية</h3>
+                            <p class="footer-brand-subtitle">رحلتك نحو حياة صحية أفضل</p>
+                        </div>
+                    </div>
+                    <p class="footer-brand-description">منصة تعليمية متقدمة تهدف إلى نشر الوعي الصحي وتعليم أساسيات الطب الوقائي بأحدث الطرق التفاعلية والعلمية المبسطة</p>
+                    
+                    <!-- Social Media -->
+                    <div class="social-links">
+                        <a href="#" class="social-link facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-link twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-link youtube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-section-title cyan">
+                        <i class="fas fa-link ml-2"></i>
+                        روابط سريعة
+                    </h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html" class="footer-link">
+                            <i class="fas fa-chevron-left text-xs ml-2"></i>
+                            الرئيسية
+                        </a></li>
+                        <li><a href="courses.html" class="footer-link">
+                            <i class="fas fa-chevron-left text-xs ml-2"></i>
+                            الدورات التعليمية
+                        </a></li>
+                        <li><a href="prevention.html" class="footer-link">
+                            <i class="fas fa-chevron-left text-xs ml-2"></i>
+                            الوقاية من الأمراض
+                        </a></li>
+                        <li><a href="tracker.html" class="footer-link">
+                            <i class="fas fa-chevron-left text-xs ml-2"></i>
+                            متابعة الصحة
+                        </a></li>
+                        <li><a href="#" class="footer-link">
+                            <i class="fas fa-chevron-left text-xs ml-2"></i>
+                            من نحن
+                        </a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-section-title green">
+                        <i class="fas fa-phone ml-2"></i>
+                        تواصل معنا
+                    </h4>
+                    <div class="space-y-4">
+                        <div class="contact-item">
+                            <div class="contact-icon green">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-info">
+                                <p>البريد الإلكتروني</p>
+                                <p>info@wiqaya.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon blue">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-info">
+                                <p>الهاتف</p>
+                                <p>+966 50 123 4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon purple">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-info">
+                                <p>العنوان</p>
+                                <p>الرياض ، المملكة العربية السعودية</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Bottom Section -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <div class="footer-copyright">
+                        <p>&copy; 2026 وقاية. جميع الحقوق محفوظة.</p>
+                    </div>
+                    <div class="footer-legal">
+                        <a href="#">سياسة الخصوصية</a>
+                        <a href="#">شروط الاستخدام</a>
+                        <a href="#">اتفاقية الخدمة</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/tracker.js"></script>
+</body>
+</html>

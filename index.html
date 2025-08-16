@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>وقاية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="nav-main">
+        <div class="container mx-auto px-6 py-5">
+            <div class="flex justify-between items-center">
+                <!-- Logo Section -->
+                <div class="logo-container group">
+                    <div class="relative">
+                        <div class="logo-icon">
+                            <i class="fas fa-heartbeat text-white text-xl animate-pulse"></i>
+                        </div>
+                        <!-- Glow effect -->
+                        <div class="logo-glow"></div>
+                    </div>
+                    <div>
+                        <h1 class="logo-text">
+                            وقاية
+                        </h1>
+                        <p class="logo-subtitle">رحلتك نحو حياة صحية أفضل</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-2 space-x-reverse">
+                    <a href="index.html" class="nav-item home active">
+                        <i class="nav-icon fas fa-home text-sm ml-2"></i>
+                        الرئيسية
+                    </a>
+                    <a href="html/prevention.html" class="nav-item prevention">
+                        <i class="nav-icon fas fa-shield-alt text-sm ml-2"></i>
+                        الوقاية من الأمراض
+                    </a>
+                    <a href="html/tracker.html" class="nav-item tracker">
+                        <i class="nav-icon fas fa-chart-line text-sm ml-2"></i>
+                        متابعة الصحة
+                    </a>
+                    <a href="html/courses.html" class="nav-item courses">
+                        <i class="nav-icon fas fa-graduation-cap text-sm ml-2"></i>
+                        الدورات
+                    </a>
+                    
+                    <!-- Login Button with special styling -->
+                    <a href="html/login.html" class="nav-item login-btn">
+                        <i class="fas fa-user text-sm ml-2"></i>
+                        تسجيل الدخول
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="mobile-menu hidden">
+        <div class="px-6 py-6 space-y-2">
+            <a href="index.html" class="mobile-menu-item home active">
+                <i class="fas fa-home ml-3"></i>
+                <span class="font-medium">الرئيسية</span>
+            </a>
+            <a href="html/prevention.html" class="mobile-menu-item prevention">
+                <i class="fas fa-shield-alt ml-3"></i>
+                <span class="font-medium">الوقاية من الأمراض</span>
+            </a>
+            <a href="html/tracker.html" class="mobile-menu-item tracker">
+                <i class="fas fa-chart-line ml-3"></i>
+                <span class="font-medium">متابعة الصحة</span>
+            </a>
+            <a href="html/courses.html" class="mobile-menu-item courses">
+                <i class="fas fa-graduation-cap ml-3"></i>
+                <span class="font-medium">الدورات</span>
+            </a>
+            <div class="border-t border-white border-opacity-20 pt-4 mt-4">
+                <a href="html/login.html" class="mobile-menu-item mobile-login-btn">
+                    <i class="fas fa-user text-white ml-3"></i>
+                    <span>تسجيل الدخول</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="pt-20">
+        <!-- Home Page -->
+        <div id="homePage" class="page active">
+            <!-- Hero Section -->
+            <section class="hero-section health-gradient text-white">
+                <div class="container mx-auto px-6 text-center">
+                    <div class="animate-float">
+                        <i class="hero-icon fas fa-user-md"></i>
+                    </div>
+                    <h1 class="hero-title animate-slide-in">مرحباً بك في وقاية</h1>
+                    <p class="hero-subtitle animate-slide-in">تعلم كيفية الحفاظ على صحتك وتحسين نمط حياتك مع أحدث المعلومات الطبية</p>
+                    <button onclick="window.location.href='html/courses.html'" class="hero-btn">
+                        ابدأ رحلتك الصحية
+                    </button>
+                </div>
+            </section>
+
+            <!-- Features Section -->
+            <section class="features-section">
+                <div class="container mx-auto px-6">
+                    <h2 class="features-title">خدماتنا المتميزة</h2>
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <div class="card-hover feature-card">
+                            <div class="feature-icon green">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3 class="feature-title">الوقاية من الأمراض</h3>
+                            <p class="feature-description">تعلم أفضل الطرق للوقاية من الأمراض المختلفة والحفاظ على صحة جيدة</p>
+                        </div>
+                        <div class="card-hover feature-card">
+                            <div class="feature-icon purple">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3 class="feature-title">متابعة الصحة</h3>
+                            <p class="feature-description">تتبع نشاطك اليومي وشرب الماء والتمارين الرياضية</p>
+                        </div>
+                        <div class="card-hover feature-card">
+                            <div class="feature-icon purple">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3 class="feature-title">دورات تعليمية</h3>
+                            <p class="feature-description">دورات شاملة في مختلف مجالات الصحة والطب الوقائي</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Statistics Section -->
+            <section class="stats-section gradient-bg text-white">
+                <div class="container mx-auto px-6">
+                    <div class="grid md:grid-cols-4 gap-8 text-center">
+                        <div class="stat-item animate-pulse-slow">
+                            <i class="stat-icon fas fa-users"></i>
+                            <h3 class="stat-number">50,000+</h3>
+                            <p>طالب مسجل</p>
+                        </div>
+                        <div class="stat-item animate-pulse-slow">
+                            <i class="stat-icon fas fa-book-medical"></i>
+                            <h3 class="stat-number">200+</h3>
+                            <p>دورة تعليمية</p>
+                        </div>
+                        <div class="stat-item animate-pulse-slow">
+                            <i class="stat-icon fas fa-award"></i>
+                            <h3 class="stat-number">95%</h3>
+                            <p>معدل الرضا</p>
+                        </div>
+                        <div class="stat-item animate-pulse-slow">
+                            <i class="stat-icon fas fa-globe"></i>
+                            <h3 class="stat-number">30+</h3>
+                            <p>دولة</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- Background Pattern -->
+        <div class="footer-pattern">
+            <div class="footer-pattern-item cyan"></div>
+            <div class="footer-pattern-item pink"></div>
+            <div class="footer-pattern-item green"></div>
+            <div class="footer-pattern-item yellow"></div>
+        </div>
+        
+        <div class="footer-content">
+            <!-- Newsletter Section -->
+            <div class="newsletter-section">
+                <div class="newsletter-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h3 class="newsletter-title">
+                    اشترك في نشرتنا الإخبارية
+                </h3>
+                <p class="newsletter-description">احصل على أحدث النصائح الصحية والمقالات المفيدة مباشرة في بريدك الإلكتروني</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="أدخل بريدك الإلكتروني" class="newsletter-input">
+                    <button class="newsletter-btn">
+                        اشترك
+                    </button>
+                </div>
+            </div>
+
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-brand-header">
+                        <div class="footer-brand-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div>
+                            <h3 class="footer-brand-title">وقاية</h3>
+                            <p class="footer-brand-subtitle">رحلتك نحو حياة صحية أفضل</p>
+                        </div>
+                    </div>
+                    <p class="footer-brand-description">منصة تعليمية متقدمة تهدف إلى نشر الوعي الصحي وتعليم أساسيات الطب الوقائي بأحدث الطرق التفاعلية والعلمية المبسطة</p>
+                    
+                    <!-- Social Media -->
+                    <div class="social-links">
+                        <a href="#" class="social-link facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-link twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-link youtube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-section-title cyan">
+                        <i class="fas fa-link ml-2"></i>
+                        روابط سريعة
+                    </h4>
+                    <ul class="footer-links">
+                        <li><a href="html/index.html" class="footer-link">
+                            <i class="fas fa-chevron-left text-xs ml-2"></i>
+                            الرئيسية
+                        </a></li>
+                        <li><a href="html/courses.html" class="footer-link">
+                            <i class="fas fa-chevron-left text-xs ml-2"></i>
+                            الدورات التعليمية
+                        </a></li>
+                        <li><a href="html/prevention.html" class="footer-link">
+                            <i class="fas fa-chevron-left text-xs ml-2"></i>
+                            الوقاية من الأمراض
+                        </a></li>
+                        <li><a href="html/tracker.html" class="footer-link">
+                            <i class="fas fa-chevron-left text-xs ml-2"></i>
+                            متابعة الصحة
+                        </a></li>
+                        <li><a href="#" class="footer-link">
+                            <i class="fas fa-chevron-left text-xs ml-2"></i>
+                            من نحن
+                        </a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-section-title green">
+                        <i class="fas fa-phone ml-2"></i>
+                        تواصل معنا
+                    </h4>
+                    <div class="space-y-4">
+                        <div class="contact-item">
+                            <div class="contact-icon green">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-info">
+                                <p>البريد الإلكتروني</p>
+                                <p>info@wiqaya.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon blue">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-info">
+                                <p>الهاتف</p>
+                                <p>+966 50 123 4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon purple">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-info">
+                                <p>العنوان</p>
+                                <p>الرياض ، المملكة العربية السعودية</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Bottom Section -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <div class="footer-copyright">
+                        <p>&copy; 2026 وقاية. جميع الحقوق محفوظة.</p>
+                    </div>
+                    <div class="footer-legal">
+                        <a href="#">سياسة الخصوصية</a>
+                        <a href="#">شروط الاستخدام</a>
+                        <a href="#">اتفاقية الخدمة</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
